@@ -1,0 +1,16 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nav-item{
+    margin: 12px;
+    font-size: 1.2rem;
+    border-radius: 30px;
+    transition: 1s ease-in-out;
+   
+}
+.nav-item:hover{
+    background-color: #b9233c;
+    
+}
